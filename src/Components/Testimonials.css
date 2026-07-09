@@ -1,0 +1,30 @@
+.testimonials-section h2 {
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+.testimonial-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.testimonial-card {
+  padding: 26px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.testimonial-card p {
+  margin: 0 0 14px;
+  color: #475569;
+  line-height: 1.75;
+}
+
+.testimonial-card span {
+  display: block;
+  color: #0f172a;
+  font-weight: 700;
+}
